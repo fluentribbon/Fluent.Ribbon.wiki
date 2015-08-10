@@ -1,4 +1,15 @@
 # Themes
+## Office 2013
+
+Call the theme in your App.xaml:
+`    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+               <ResourceDictionary Source="/Fluent;Component/Themes/Office2013/Generic.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>`
+
 ## Office 2010
 ### DWM
 #### Silver
