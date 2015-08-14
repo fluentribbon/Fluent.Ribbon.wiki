@@ -43,9 +43,10 @@ BEWARE: You also need to add one of the themes in `App.xaml`, for example:
 
 ```xaml
 <Application.Resources>
-    <!--Attach Default Fluent Control's Theme-->
-    <ResourceDictionary Source="pack://application:,,,/Fluent;
-        Component/Themes/Office2010/Silver.xaml" />
+    <!--Attach Default Fluent Control's theme (currently Office 2010) -->
+    <ResourceDictionary Source="pack://application:,,,/Fluent;Component/Themes/Generic.xaml" />
+    <!--Or attach the Office 2013 theme -->
+    <ResourceDictionary Source="pack://application:,,,/Fluent;Component/Themes/Office2013/Generic.xaml" />
 </Application.Resources>
 ```
 
