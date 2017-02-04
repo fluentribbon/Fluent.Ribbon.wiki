@@ -1,1 +1,1 @@
-Welcome to the Fluent.Ribbon wiki!
+Please visit http://fluentribbon.github.io/documentation/ for documentation.
